@@ -1,0 +1,219 @@
+.wrapper {
+  background: radial-gradient(circle at bottom left, #1a0916, #09080f 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 50px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.wrapper::before {
+  content: "";
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 60%;
+  height: 80%;
+  background: radial-gradient(
+    circle at 10% 50%,
+    rgba(139, 42, 110, 0.1),
+    transparent 70%
+  );
+  z-index: 1;
+  pointer-events: none;
+  transform: rotate(20deg);
+}
+.wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: -5%;
+  right: -5%;
+  width: 50%;
+  height: 60%;
+  background: radial-gradient(
+    circle at 90% 90%,
+    rgba(200, 50, 200, 0.08),
+    transparent 70%
+  );
+  z-index: 1;
+  pointer-events: none;
+  transform: rotate(-30deg);
+}
+
+
+.banner {
+  position: relative;
+  background: rgba(15, 15, 20, 0.8);
+  border-radius: 300px 300px 300px 300px;
+  padding: 100px 100px 120px;
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+  color: #fff;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+  overflow: hidden;
+}
+
+.handText {
+  font-family: "Comic Sans MS", cursive;
+  color: #ff63b8;
+  font-size: 1.3rem;
+  position: absolute;
+  top: 90px;
+  left: 15rem;
+  white-space: nowrap;
+  z-index: 11;
+  transform: rotate(-15deg);
+  transform-origin: top left;
+}
+
+.arrow {
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: inline-block;
+  transform: rotate(-45deg) translate(-5px, -5px);
+}
+
+
+.title {
+  font-size: 3.8rem;
+  font-weight: 300;
+  margin: 10px 0 20px;
+  line-height: 1.2;
+  z-index: 11;
+  color: #fff; 
+}
+
+.title span {
+  background: linear-gradient(90deg, #ff65b4, #ff4e84);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.desc {
+  font-size: 1.2rem;
+  color: #bbb;
+  margin: 30px auto 40px;
+  line-height: 1.6;
+  max-width: 60%;
+  z-index: 11;
+}
+
+.joinBtn {
+  background: linear-gradient(90deg, #ff6b6b, #ff3cac);
+  border: none;
+  color: #fff;
+  padding: 14px 40px;
+  font-size: 1.5rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(255, 78, 132, 0.4);
+  z-index: 11;
+}
+
+.joinBtn:hover {
+  background: linear-gradient(90deg, #ff7ba8, #ff4f8f);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 78, 132, 0.6);
+}
+
+.tag {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  border-radius: 25px;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 1.2rem;
+  padding: 16px 36px;
+  transition: all 0.4s ease;
+  pointer-events: none;
+  z-index: 9;
+  white-space: nowrap;
+}
+
+.activeTag {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  opacity: 1 !important;
+}
+
+/* Tag positions */
+
+/* Fun (tag0) */
+.tag0 {
+  top: 156px;
+  left: 289px;
+  transform: rotate(-20deg);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1rem;
+  padding: 10px 35px;
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Inclusive (tag1) */
+.tag1 {
+  top: 99px;
+  right: 284px;
+  transform: rotate(14deg);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1rem;
+  padding: 10px 35px;
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Focused */
+.tag2 {
+  bottom: 0rem; 
+  left: 15rem;
+  transform: rotate(17deg);
+}
+
+/* Collaborative*/
+.tag3 {
+  bottom: 7px;
+  left: 21rem;
+  transform: rotate(-22deg);
+}
+
+/* United (tag4) */
+.tag4 {
+  bottom: 7px;
+  left: 43%;
+  transform: translateX(-10%) rotate(17deg);
+}
+
+/* Vibrant (tag5) */
+.tag5 {
+  bottom: 0.6rem;
+  right: 28rem;
+  transform: rotate(-22deg);
+}
+
+/* Dynamic (tag6) */
+.tag6 {
+  bottom: 0px;
+  right: 20rem;
+  transform: rotate(22deg);
+}
+
+/* Motivated (tag7)  */
+.tag7 {
+  bottom: 0rem;
+  right: 12rem;
+  transform: rotate(-31deg);
+}
